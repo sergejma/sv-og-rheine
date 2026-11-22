@@ -86,8 +86,22 @@ function formatDate(iso: string): string {
   return `${d}.${m}.${y}`;
 }
 
+// Im CMS kann ein Bild auch nur mit Dateinamen eingetragen werden. Solche
+// Angaben zeigen dann auf den Medienordner statt relativ zur Unterseite.
+function bildPfad(wert: unknown): string {
+  const pfad = String(wert ?? '').trim();
+  if (!pfad || pfad.startsWith('/') || /^(https?:)?\/\//i.test(pfad) || pfad.startsWith('data:')) {
+    return pfad;
+  }
+  return `/uploads/${pfad.replace(/^(public\/)?uploads\//, '')}`;
+}
+
 function renderMarkdown(md: string): string {
-  return marked.parse(md) as string;
+  const html = marked.parse(md) as string;
+  return html.replace(
+    /(<img\b[^>]*\bsrc=")([^"]+)(")/g,
+    (_treffer, davor: string, src: string, danach: string) => davor + bildPfad(src) + danach
+  );
 }
 
 function loadYaml<T>(relPath: string): T {
@@ -112,7 +126,7 @@ export function getBericht(slug: string): Bericht {
     date: iso,
     dateFormatted: formatDate(iso),
     teaser: String(data.teaser ?? ''),
-    image: data.image ? String(data.image) : undefined,
+    image: data.image ? bildPfad(String(data.image)) : undefined,
     html: renderMarkdown(content),
   };
 }
@@ -138,18 +152,22 @@ export function getTermine(): Termine {
 }
 
 export function getGalerie(): GalerieBild[] {
-  return loadYaml<{ bilder?: GalerieBild[] }>('galerie.yml').bilder ?? [];
+  const bilder = loadYaml<{ bilder?: GalerieBild[] }>('galerie.yml').bilder ?? [];
+  return bilder.map((eintrag) => ({ ...eintrag, bild: bildPfad(eintrag.bild) }));
 }
 
 export function getVorstand(): VorstandPerson[] {
-  return loadYaml<{ personen?: VorstandPerson[] }>('vorstand.yml').personen ?? [];
+  const personen = loadYaml<{ personen?: VorstandPerson[] }>('vorstand.yml').personen ?? [];
+  return personen.map((person) => ({ ...person, foto: bildPfad(person.foto) }));
 }
 
 export function getMitglieder(): MitgliederDaten {
   const data = loadYaml<Partial<MitgliederDaten>>('mitglieder.yml');
+  const mitFoto = (liste: Mitglied[] = []) =>
+    liste.map((mitglied) => ({ ...mitglied, foto: bildPfad(mitglied.foto) }));
   return {
-    hundefuehrer: data.hundefuehrer ?? [],
-    mitglieder: data.mitglieder ?? [],
+    hundefuehrer: mitFoto(data.hundefuehrer),
+    mitglieder: mitFoto(data.mitglieder),
   };
 }
 
