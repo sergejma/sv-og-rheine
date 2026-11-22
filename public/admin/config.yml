@@ -54,7 +54,7 @@ collections:
           time_format: false,
         }
       - { label: Teaser, name: teaser, widget: text, hint: "1–2 Sätze für die Vorschau auf der Startseite." }
-      - { label: Bild, name: image, widget: image, required: false, hint: "Vorschaubild für die Startseite." }
+      - { label: Bild, name: image, widget: image, choose_url: false, required: false, hint: "Vorschaubild für die Startseite." }
       - label: Text
         name: body
         widget: markdown
@@ -77,7 +77,7 @@ collections:
             fields:
               - { label: Name, name: name, widget: string }
               - { label: Funktion, name: rolle, widget: string, hint: "z. B. 1. Vorsitzender" }
-              - { label: Foto, name: foto, widget: image }
+              - { label: Foto, name: foto, widget: image, choose_url: false }
               - { label: E-Mail, name: email, widget: string, required: false, hint: "Schreibweise mit (at) statt @ schützt vor Spam-Robotern." }
               - { label: Telefon, name: telefon, widget: string, required: false }
 
@@ -95,7 +95,7 @@ collections:
             fields:
               - { label: Name, name: name, widget: string }
               - { label: Hund, name: hund, widget: string, required: false }
-              - { label: Foto, name: foto, widget: image }
+              - { label: Foto, name: foto, widget: image, choose_url: false }
           - label: Mitglieder
             name: mitglieder
             widget: list
@@ -103,7 +103,7 @@ collections:
             fields:
               - { label: Name, name: name, widget: string }
               - { label: Hund, name: hund, widget: string, required: false }
-              - { label: Foto, name: foto, widget: image }
+              - { label: Foto, name: foto, widget: image, choose_url: false }
 
   - name: pruefungsergebnisse
     label: Prüfungen
@@ -183,5 +183,5 @@ collections:
             widget: list
             summary: "{{fields.beschreibung}}"
             fields:
-              - { label: Bild, name: bild, widget: image }
+              - { label: Bild, name: bild, widget: image, choose_url: false }
               - { label: Beschreibung, name: beschreibung, widget: string }
