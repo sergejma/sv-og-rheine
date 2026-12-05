@@ -35,12 +35,12 @@ hundefuehrer:
   - name: Annika Kerfin
     hund: Beppo
     foto: /uploads/mitglied-annika-kerfin-beppo.jpg
-  - name: Nicole Potthoff
+  - name: Nicole Thiekötter
     hund: Curly Fries
-    foto: /uploads/mitglied-nicole-potthoff-curly-fries.jpg
-  - name: Ute Kenning
-    hund: Pepper
-    foto: /uploads/mitglied-ute-kenning-pepper.jpg
+    foto: /uploads/2026-12-05-nicole-thiekoetter.jpeg
+  - name: Michelle Jarvers
+    hund: ""
+    foto: /uploads/2026-12-05-michelle-jarvers.jpeg
 mitglieder:
   - name: Irene Hupp
     foto: /uploads/mitglied-irene-hupp.jpg
@@ -59,7 +59,5 @@ mitglieder:
     foto: /uploads/mitglied-jonas-westphal.jpg
   - name: Uwe Upmann
     foto: /uploads/mitglied-uwe-upmann.jpg
-  - name: Detlev Kenning
-    foto: /uploads/mitglied-detlev-kenning.jpg
   - name: Thomas Kerfin
-    foto: /uploads/mitglied-thomas-kerfin.jpg
+    foto: /uploads/2026-12-05-ithomas-kervin.jpeg
