@@ -1,7 +1,6 @@
 ---
-title: "Impressum"
+title: Impressum
 ---
-
 Vereins für Deutsche Schäferhund (SV)
 
 Ortsguppe Rheine
@@ -9,3 +8,7 @@ Ortsguppe Rheine
 Am Moosgraben
 
 48429 Rheine
+
+Karl Pelz
+
+cc.pelz@t-online.de
