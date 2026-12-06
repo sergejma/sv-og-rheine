@@ -1,7 +1,7 @@
 ---
 title: Impressum
 ---
-Vereins für Deutsche Schäferhund (SV)
+Verein für Deutsche Schäferhunde (SV)
 
 Ortsguppe Rheine
 
