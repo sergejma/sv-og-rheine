@@ -11,8 +11,6 @@ Am Moosgraben
 
 48429 Rheine
 
-E-Mailadresse: admin@sv-og-rheine.de
-
 1. Vorsitzender: Wolfgang Noack
 
 Link zum Impressum: [/impressum](/impressum)
