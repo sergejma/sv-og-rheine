@@ -32,14 +32,14 @@ hundefuehrer:
   - name: Lukasz Poswiatowski
     hund: Ninja
     foto: /uploads/mitglied-poswiatowski.jpg
-  - name: Annika Kerfin
+  - name: Thomas Kerfin
     hund: Beppo
-    foto: /uploads/mitglied-annika-kerfin-beppo.jpg
-  - name: Nicole Thiekötter
-    hund: Curly Fries
+    foto: /uploads/2026-12-05-ithomas-kervin.jpeg
+  - name: Monice Badenberg
+    hund: Votan von Ludwigseck
     foto: /uploads/2026-12-05-nicole-thiekoetter.jpeg
   - name: Michelle Jarvers
-    hund: ""
+    hund: Ares vom Denver-Clan
     foto: /uploads/2026-12-05-michelle-jarvers.jpeg
 mitglieder:
   - name: Irene Hupp
@@ -59,6 +59,6 @@ mitglieder:
     foto: /uploads/mitglied-jonas-westphal.jpg
   - name: Uwe Upmann
     foto: /uploads/mitglied-uwe-upmann.jpg
-  - name: Thomas Kerfin
-    foto: /uploads/2026-12-05-ithomas-kervin.jpeg
-    hund: Beppo
+  - name: Annika Kerfin
+    foto: /uploads/mitglied-annika-kerfin-beppo.jpg
+    hund: ""
