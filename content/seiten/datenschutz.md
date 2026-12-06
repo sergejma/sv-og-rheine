@@ -1,7 +1,6 @@
 ---
-title: "Datenschutzerklärung"
+title: Datenschutzerklärung
 ---
-
 Diese Datenschutzerklärung klärt Sie über die Art, den Umfang und Zweck der Verarbeitung von personenbezogenen Daten (nachfolgend kurz „Daten") innerhalb unseres Onlineangebotes und der mit ihm verbundenen Webseiten, Funktionen und Inhalte sowie externen Onlinepräsenzen, wie z.B. unser Social Media Profile auf (nachfolgend gemeinsam bezeichnet als „Onlineangebot"). Im Hinblick auf die verwendeten Begrifflichkeiten, wie z.B. „Verarbeitung" oder „Verantwortlicher" verweisen wir auf die Definitionen im Art. 4 der Datenschutzgrundverordnung (DSGVO).
 
 ## Verantwortlicher
@@ -18,15 +17,15 @@ E-Mailadresse: admin@sv-og-rheine.de
 
 Link zum Impressum: [/impressum](/impressum)
 
-Kontakt Datenschutzbeauftragte/r: admin@sv-og-rheine.de
+Kontakt Datenschutzbeauftragte cc.pelz@t-online.de
 
 ## Arten der verarbeiteten Daten:
 
-- Bestandsdaten (z.B., Namen, Adressen).
-- Kontaktdaten (z.B., E-Mail, Telefonnummern).
-- Inhaltsdaten (z.B., Texteingaben, Fotografien, Videos).
-- Nutzungsdaten (z.B., besuchte Webseiten, Interesse an Inhalten, Zugriffszeiten).
-- Meta-/Kommunikationsdaten (z.B., Geräte-Informationen, IP-Adressen).
+* Bestandsdaten (z.B., Namen, Adressen).
+* Kontaktdaten (z.B., E-Mail, Telefonnummern).
+* Inhaltsdaten (z.B., Texteingaben, Fotografien, Videos).
+* Nutzungsdaten (z.B., besuchte Webseiten, Interesse an Inhalten, Zugriffszeiten).
+* Meta-/Kommunikationsdaten (z.B., Geräte-Informationen, IP-Adressen).
 
 ## Kategorien betroffener Personen
 
@@ -34,10 +33,10 @@ Besucher und Nutzer des Onlineangebotes (Nachfolgend bezeichnen wir die betroffe
 
 ## Zweck der Verarbeitung
 
-- Zurverfügungstellung des Onlineangebotes, seiner Funktionen und Inhalte.
-- Beantwortung von Kontaktanfragen und Kommunikation mit Nutzern.
-- Sicherheitsmaßnahmen.
-- Reichweitenmessung/Marketing
+* Zurverfügungstellung des Onlineangebotes, seiner Funktionen und Inhalte.
+* Beantwortung von Kontaktanfragen und Kommunikation mit Nutzern.
+* Sicherheitsmaßnahmen.
+* Reichweitenmessung/Marketing
 
 ## Verwendete Begrifflichkeiten
 
@@ -124,5 +123,3 @@ Die hierbei verarbeiteten Daten, die Art, der Umfang und der Zweck und die Erfor
 Wir löschen Daten, die zur Erbringung unserer satzungs- und geschäftsmäßigen Zwecke nicht mehr erforderlich sind. Dies bestimmt sich entsprechend der jeweiligen Aufgaben und vertraglichen Beziehungen. Im Fall geschäftlicher Verarbeitung bewahren wir die Daten so lange auf, wie sie zur Geschäftsabwicklung, als auch im Hinblick auf etwaige Gewährleistungs- oder Haftungspflichten relevant sein können. Die Erforderlichkeit der Aufbewahrung der Daten wird alle drei Jahre überprüft; im Übrigen gelten die gesetzlichen Aufbewahrungspflichten.
 
 Stand: Juli 2026
-
-[Erstellt mit Datenschutz-Generator.de von RA Dr. Thomas Schwenke](https://datenschutz-generator.de)
